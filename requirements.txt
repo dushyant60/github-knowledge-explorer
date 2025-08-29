@@ -1,0 +1,13 @@
+streamlit==1.37.0
+requests==2.32.3
+python-dotenv==1.0.1
+langchain==0.2.10
+langchain-core==0.2.24
+langchain-google-genai==1.0.8
+google-generativeai==0.7.2
+PyGithub==2.5.0
+# Evaluation dependencies
+ragas==0.1.6
+datasets==2.20.0
+scikit-learn==1.5.1
+numpy==1.26.4

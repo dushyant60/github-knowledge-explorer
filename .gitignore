@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+
+# Streamlit cache
+.streamlit/
+
+# macOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Data and cache folders (if generated locally)
+data/
+repo_cache/
+*.zip
+
+# Logs
+*.log
+
+# SQLite and database files
+*.sqlite3
+*.db
+
+# Evaluation outputs
+app/evaluation/evaluation_results.json
+app/evaluation/qa_log.jsonl
